@@ -1,7 +1,7 @@
 name: Party
-version: '1.0.0'
+version: '1.0.1'
 main: com.darkun7.party.PartyPlugin
-api-version: '1.21'
+api-version: '26.3'
 description: A standalone Party system for RuneMobs, Jobs, and chat prefixes.
 authors: [darkun7]
 
